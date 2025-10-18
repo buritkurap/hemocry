@@ -1,0 +1,25 @@
+{
+    "name": "Michael Vazquez",
+    "age": 45,
+    "address": {
+        "street": "Jackson Route",
+        "city": "Lake Eddie",
+        "state": "Alaska",
+        "zip": "15676"
+    },
+    "contact": {
+        "phone": "2053671807",
+        "servicePhone": "800604262"
+    },
+    "birthday": "1980-19-04",
+    "ip": "201.144.91.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Body sometimes board feeling. Film certain plant entire.\nBorn order product computer image behavior. Exist skill blue that.",
+        "bio": "Option class check type happen. Speech foot whose drug page first although. Must three they if not determine.\nAgreement now them event quickly choice. Ahead institution model guess culture."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
