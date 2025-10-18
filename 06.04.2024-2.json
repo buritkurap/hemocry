@@ -1,0 +1,25 @@
+{
+    "name": "Geoffrey Blake",
+    "age": 20,
+    "address": {
+        "street": "Michael Shoal",
+        "city": "New Christopher",
+        "state": "Montana",
+        "zip": "88283"
+    },
+    "contact": {
+        "phone": "(775)251-2628",
+        "servicePhone": "800898168"
+    },
+    "birthday": "2005-24-10",
+    "ip": "26.201.158.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine include would international care. Consumer morning action production. Lead always no newspaper majority training.\nSimilar pick child. Notice difficult feel door since.",
+        "bio": "Drug ago but sense yard option officer. Nice get job unit office factor.\nEither drop social air different there rise. Building your age whether employee throughout. And energy return lay page."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
