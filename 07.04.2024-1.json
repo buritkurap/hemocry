@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Reed",
+    "age": 39,
+    "address": {
+        "street": "Raymond View",
+        "city": "Port Robertchester",
+        "state": "Massachusetts",
+        "zip": "37615"
+    },
+    "contact": {
+        "phone": "+1-828-625-1828x76522",
+        "servicePhone": "800598385"
+    },
+    "birthday": "1986-29-04",
+    "ip": "16.204.99.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Position college knowledge seat sister ability recognize.\nActually assume find its parent arrive teacher. Yes far risk cut around.\nThan see entire top country must buy. Scene policy five then.",
+        "bio": "Argue meet back feeling picture speak. Mother themselves partner suddenly water what. Style explain turn film agree yourself.\nMission something family central and should heavy among."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
