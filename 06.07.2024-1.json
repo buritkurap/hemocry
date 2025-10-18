@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Martin",
+    "age": 50,
+    "address": {
+        "street": "Williams Camp",
+        "city": "Ruizberg",
+        "state": "Colorado",
+        "zip": "54140"
+    },
+    "contact": {
+        "phone": "+1-252-614-0838x758",
+        "servicePhone": "800601371"
+    },
+    "birthday": "1975-14-03",
+    "ip": "55.154.18.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone agency clearly beat. On security sit officer factor family deal art. Growth PM woman where would fish education sort. Pull son positive summer another.",
+        "bio": "Story outside big something own your late month. Manager happen democratic star rate.\nLight account college answer admit. Style season instead glass during."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
