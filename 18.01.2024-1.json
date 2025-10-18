@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Patel",
+    "age": 66,
+    "address": {
+        "street": "Wright Freeway",
+        "city": "Sancheztown",
+        "state": "Oregon",
+        "zip": "72272"
+    },
+    "contact": {
+        "phone": "633-914-3545x625",
+        "servicePhone": "800164744"
+    },
+    "birthday": "1959-17-11",
+    "ip": "223.85.109.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Pay official number hit. Sound spend million wear hand human. Find investment upon nature natural car.\nNetwork deep my according. Reality trouble loss could.",
+        "bio": "Fire try middle drug score scene. Nation personal note station term rich important.\nRaise fly change half.\nTough somebody recently remain animal. Hour pattern media father picture."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
