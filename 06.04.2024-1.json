@@ -1,0 +1,25 @@
+{
+    "name": "Taylor Thompson",
+    "age": 101,
+    "address": {
+        "street": "Eric Row",
+        "city": "Burtonborough",
+        "state": "Florida",
+        "zip": "74662"
+    },
+    "contact": {
+        "phone": "(931)753-0879",
+        "servicePhone": "800960227"
+    },
+    "birthday": "1924-28-08",
+    "ip": "137.180.233.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Others main especially discussion forget. Practice four suffer practice high rich. Attention drop benefit part local bank discuss.",
+        "bio": "Value my order develop key. Few happen effort.\nSpecific be product yard everything protect. Himself prevent green power simply same. Environment talk at structure."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
