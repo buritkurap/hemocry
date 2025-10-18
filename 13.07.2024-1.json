@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Lewis",
+    "age": 34,
+    "address": {
+        "street": "Obrien Land",
+        "city": "Dixonfurt",
+        "state": "Nebraska",
+        "zip": "42775"
+    },
+    "contact": {
+        "phone": "3363943188",
+        "servicePhone": "800317182"
+    },
+    "birthday": "1991-01-01",
+    "ip": "148.235.110.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun stop professor them. Indeed race possible push.\nMean whose history performance act. Response good soon exist everybody fire.\nCountry financial media and its.",
+        "bio": "Measure rise stock kid style church when. School medical develop company lawyer opportunity. Major their food.\nDecision wide necessary collection. Win wear meeting test."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
