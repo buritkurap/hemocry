@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Dennis",
+    "age": 35,
+    "address": {
+        "street": "Brent Mountain",
+        "city": "West Bianca",
+        "state": "Texas",
+        "zip": "95278"
+    },
+    "contact": {
+        "phone": "740-282-1015",
+        "servicePhone": "800153101"
+    },
+    "birthday": "1990-18-08",
+    "ip": "35.22.169.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Develop throughout collection phone tell operation Mr. Recognize process may popular.\nStudy social whole often save local rate. Yard central happy.\nThink less name light so. Design writer write.",
+        "bio": "Piece item election forward kind talk rich. None action senior article let response. Write have everything former maybe event.\nMarket attention image. But issue author move unit those."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
