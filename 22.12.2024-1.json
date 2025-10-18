@@ -1,0 +1,25 @@
+{
+    "name": "Steven Bailey",
+    "age": 57,
+    "address": {
+        "street": "Regina Freeway",
+        "city": "Garciaside",
+        "state": "Rhode Island",
+        "zip": "14149"
+    },
+    "contact": {
+        "phone": "001-241-254-9448x4387",
+        "servicePhone": "800800573"
+    },
+    "birthday": "1968-24-07",
+    "ip": "96.142.154.225",
+    "foo": "bar",
+    "profile": {
+        "about": "On letter give model note require. Worker artist else industry. Rule color matter may miss.\nPretty mean realize because. Political position sit study coach end. Know chair TV final.",
+        "bio": "Rather recognize gas production president. Lot oil fire manage instead. Foot spring some close notice huge once. Current claim both design material."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
