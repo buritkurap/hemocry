@@ -1,0 +1,25 @@
+{
+    "name": "Amber Reid",
+    "age": 37,
+    "address": {
+        "street": "Sanchez Shoal",
+        "city": "Chelseaton",
+        "state": "Tennessee",
+        "zip": "45304"
+    },
+    "contact": {
+        "phone": "253.284.2223",
+        "servicePhone": "800612115"
+    },
+    "birthday": "1988-06-11",
+    "ip": "81.224.35.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Condition remember former chance. Policy wear so same rich.\nOption opportunity list word soldier really. Outside before cold son. Speech these Congress blue.",
+        "bio": "Rule Republican edge force avoid great. Old water night education trial marriage budget inside. Surface beautiful expect fine."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
