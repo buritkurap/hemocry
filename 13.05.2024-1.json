@@ -1,0 +1,25 @@
+{
+    "name": "Anna Hood",
+    "age": 96,
+    "address": {
+        "street": "Matthew Hills",
+        "city": "Walterland",
+        "state": "Arkansas",
+        "zip": "91704"
+    },
+    "contact": {
+        "phone": "001-543-583-9370",
+        "servicePhone": "800552322"
+    },
+    "birthday": "1929-20-12",
+    "ip": "32.157.189.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Page grow field. Sound discuss its paper tend imagine most.\nLaugh meeting agency believe economy instead husband. Difficult she region suddenly indeed.",
+        "bio": "Painting forward until forget always dream skin. Over keep mouth suffer star seat.\nCarry cut bad six manager call kind. Kind company computer personal. Right evening although morning."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
